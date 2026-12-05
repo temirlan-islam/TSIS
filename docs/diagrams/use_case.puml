@@ -1,0 +1,39 @@
+@startuml
+left to right direction
+skinparam shadowing false
+skinparam packageStyle rectangle
+
+actor "Site Visitor" as Visitor
+actor "Recruiter / KBTU Reviewer" as Recruiter
+actor "Keyboard & Screen\nReader User" as A11yUser
+actor "Spam Bot / Scraper" as Bot
+
+rectangle "Temirlan Islam — Developer Workbench & Zine" {
+  usecase "Switch Language\n(KK / RU / EN)" as UC_Lang
+  usecase "Inspect Timeline (120 ENT),\n6 Courses & Teaching Work" as UC_Edu
+  usecase "Filter 5 Engineering Tracks &\nExpand Architecture Notes" as UC_Proj
+  usecase "Explore Anime Posters, AI Video,\nBarça/Messi, Lyrics & MP3 Tracks" as UC_Beyond
+  usecase "Reveal & Copy Obfuscated Email\n+ GitHub / LinkedIn" as UC_Email
+  usecase "Validate & Submit\nContact Form" as UC_Form
+  usecase "Navigate via Skip Link,\nARIA & Keyboard" as UC_A11y
+  usecase "Block Bot Submission\nvia Honeypot" as UC_Honeypot
+}
+
+Visitor --> UC_Lang
+Visitor --> UC_Edu
+Visitor --> UC_Proj
+Visitor --> UC_Beyond
+Visitor --> UC_Form
+
+Recruiter --> UC_Lang
+Recruiter --> UC_Edu
+Recruiter --> UC_Proj
+Recruiter --> UC_Email
+Recruiter --> UC_Form
+
+A11yUser --> UC_A11y
+A11yUser --> UC_Lang
+
+Bot ..> UC_Honeypot : blocked
+Bot ..> UC_Email : no raw address in HTML
+@enduml

@@ -1,0 +1,78 @@
+@startuml
+skinparam shadowing false
+skinparam componentStyle rectangle
+
+package "Static Site Root (file:// or InfinityFree htdocs/)" {
+
+  package "5 Semantic HTML5 Pages" {
+    [index.html\n(Sticky Rail + Currently + Timeline)] as Index
+    [education.html\n(Karpathy Timeline + 6 Courses)] as Edu
+    [projects.html\n(Lex Fridman Grouped Index)] as Proj
+    [beyond.html\n(Anime Gallery + Lyrics + Board)] as Beyond
+    [contact.html\n(Email Reveal + Honeypot Form)] as Contact
+  }
+
+  package "4 Modular CSS3 Files" {
+    [css/tokens.css] as Tokens
+    [css/base.css] as Base
+    [css/components.css] as Comp
+    [css/pages.css] as PagesCSS
+  }
+
+  package "3 Modular Vanilla JS Modules" {
+    [js/i18n.js\n(WORKBENCH_I18N)] as I18N
+    [js/main.js\n(i18n, Motion, Filters, Counter, Audio)] as MainJS
+    [js/contact.js\n(Email Reveal/Copy & Form)] as ContactJS
+  }
+
+  package "Assets & QA" {
+    [assets/doodles.svg, img/*,\naudio/*.mp3 & video/*.mp4] as Doodles
+    [tests/test_site.py\n(19 unittest Checks)] as Tests
+  }
+}
+
+package "Browser APIs" {
+  [URLSearchParams &\nHistory API] as URLAPI
+  [localStorage] as Storage
+  [IntersectionObserver &\nrAF] as Observer
+  [HTML5 Audio API] as AudioAPI
+}
+
+Index --> Tokens
+Index --> Base
+Index --> Comp
+Index --> PagesCSS
+Index --> Doodles
+
+Edu --> Tokens
+Proj --> Tokens
+Beyond --> Tokens
+Contact --> Tokens
+
+Index --> I18N
+Index --> MainJS
+
+Edu --> I18N
+Edu --> MainJS
+
+Proj --> I18N
+Proj --> MainJS
+
+Beyond --> I18N
+Beyond --> MainJS
+
+Contact --> I18N
+Contact --> MainJS
+Contact --> ContactJS
+
+MainJS --> I18N
+MainJS --> URLAPI
+MainJS --> Storage
+MainJS --> Observer
+MainJS --> AudioAPI
+ContactJS --> I18N
+
+Tests ..> Index : verifies structure & facts
+Tests ..> I18N : parity & Kazakh glyphs
+Tests ..> Comp : responsive & motion rules
+@enduml

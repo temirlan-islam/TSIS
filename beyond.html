@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Anime cover gallery with 1,840+ episode counter, FC Barcelona &amp; Messi, gym routine, Kazakh &amp; Russian lyrics, and honest achievements.">
+  <title>Beyond Code — Temirlan Islam</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23141413'/%3E%3Crect x='0' y='0' width='16' height='4' fill='%23004d98'/%3E%3Crect x='16' y='0' width='16' height='4' fill='%23a50044'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='monospace' font-weight='700' font-size='15' fill='%23f8f6f0'%3ETI%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <noscript><style>.reveal{opacity:1!important;transform:none!important;}</style></noscript>
+</head>
+<body data-page="beyond">
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="icon-pick" viewBox="0 0 32 32">
+      <path d="M16 3.5C8.5 3.5 4.8 7.8 4.8 13.8c0 7.2 7.2 13.4 11.2 15.2 4-1.8 11.2-8 11.2-15.2 0-6-3.7-10.3-11.2-10.3z" fill="#ffffff" stroke="#141413" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M10.5 11.5h11M11.5 15.5h9M13.5 19.5h5" stroke="#a50044" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="16" cy="7.6" r="1.6" fill="#004d98"/>
+    </symbol>
+    <symbol id="icon-ball" viewBox="0 0 32 32">
+      <circle cx="16" cy="16" r="13.5" fill="#ffffff" stroke="#141413" stroke-width="2.1"/>
+      <polygon points="16,9.5 21.8,13.7 19.6,20.5 12.4,20.5 10.2,13.7" fill="#004d98" stroke="#141413" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="M16 2.5v7M28 11.2l-6.2 2.5M24.2 26.8l-4.6-6.3M7.8 26.8l4.6-6.3M4 11.2l6.2 2.5" stroke="#a50044" stroke-width="1.9" stroke-linecap="round"/>
+      <circle cx="16" cy="15.6" r="1.4" fill="#ffffff"/>
+    </symbol>
+  </svg>
+
+  <a href="#main" class="skip-link" data-i18n="skip_link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" data-nav-link data-base-href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">TI</span>
+        <span data-i18n="site_brand">Temirlan Islam</span>
+      </a>
+      <nav id="main-nav" class="main-nav" data-i18n-aria="nav_aria" aria-label="Main navigation">
+        <a href="index.html" data-nav-link data-base-href="index.html" data-i18n="nav_home">Home</a>
+        <a href="education.html" data-nav-link data-base-href="education.html" data-i18n="nav_edu">Education</a>
+        <a href="projects.html" data-nav-link data-base-href="projects.html" data-i18n="nav_proj">Projects</a>
+        <a href="beyond.html" data-nav-link data-base-href="beyond.html" aria-current="page" data-i18n="nav_beyond">Beyond Code</a>
+        <a href="contact.html" data-nav-link data-base-href="contact.html" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="header-controls">
+        <div class="lang-switcher" role="group" data-i18n-aria="lang_aria" aria-label="Language selector">
+          <button type="button" class="lang-btn" data-lang="kk" aria-pressed="false">ҚАЗ</button>
+          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">РУС</button>
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">ENG</button>
+        </div>
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" data-i18n-aria="menu_aria" aria-label="Toggle navigation menu">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-section">
+      <div class="container page-shell">
+        <aside class="profile-rail reveal">
+          <div class="profile-card">
+            <img src="assets/img/avatar.jpg" width="88" height="88" class="profile-avatar-img" data-i18n-alt="alt_avatar" alt="Portrait of Temirlan Islam standing by a window at KBTU">
+            <h2 class="profile-name" data-i18n="site_brand">Temirlan Islam</h2>
+            <p class="profile-role" data-i18n="rail_role">3rd-Year Information Systems · KBTU (SITE)</p>
+
+            <ul class="rail-list">
+              <li>
+                <span class="rail-key" data-i18n="rail_k_eng">Engineering</span>
+                <span data-i18n="rail_v_eng">KBTU IS · Unity 2D · Arduino · Django &amp; PostgreSQL</span>
+              </li>
+              <li>
+                <span class="rail-key" data-i18n="rail_k_teach">Teaching &amp; Work</span>
+                <span data-i18n="rail_v_teach">Summer assistant (with my brother) · Younger classes</span>
+              </li>
+              <li>
+                <span class="rail-key" data-i18n="rail_k_now">Building Now</span>
+                <span data-i18n="rail_v_now">Shinobi: Combo Clash, REST APIs &amp; desk electronics</span>
+              </li>
+              <li>
+                <span class="rail-key" data-i18n="rail_k_lang">Languages</span>
+                <span data-i18n="rail_v_lang">Kazakh (native) · Russian (fluent) · English (fluent)</span>
+              </li>
+            </ul>
+
+            <div class="rail-links">
+              <a href="https://github.com/temirlan-islam" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://www.linkedin.com/in/temirlan-islam-0a8942335" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="contact.html" data-nav-link data-base-href="contact.html" data-i18n="nav_contact">Contact</a>
+            </div>
+          </div>
+        </aside>
+
+        <div class="editorial-main">
+          <div class="page-intro" style="margin-bottom:0;">
+            <span class="badge" data-i18n="beyond_badge">OFF THE CLOCK</span>
+            <h1 data-i18n="beyond_h1">Beyond Code</h1>
+            <p class="muted" style="margin-bottom:0;" data-i18n="beyond_intro">Long anime arcs, FC Barcelona matches, gym sessions, Kazakh &amp; Russian songwriting notebooks, and an honest achievements board.</p>
+          </div>
+
+          <article class="editorial-card editorial-card--blue reveal">
+            <div class="section-head">
+              <h2 data-i18n="anime_h2">Anime Cover Gallery &amp; Episode Counter</h2>
+              <span class="section-kicker" data-i18n="anime_kicker">1,840+ EPISODES</span>
+            </div>
+
+            <div class="anime-stats">
+              <div class="stat-box">
+                <span class="stat-num" data-count-to="1120">1,120</span>
+                <span class="mono muted" data-i18n="anime_op_lbl">One Piece episodes</span>
+              </div>
+              <div class="stat-box stat-box--blue">
+                <span class="stat-num" data-count-to="720">720</span>
+                <span class="mono muted" data-i18n="anime_nar_lbl">Naruto (finished)</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num" data-count-to="1840" data-count-suffix="+">1,840+</span>
+                <span class="mono muted" data-i18n="anime_tot_lbl">Total episodes (+ films)</span>
+              </div>
+            </div>
+
+            <p class="anime-joke" data-i18n="anime_joke">Zero regrets. Mostly. If only debugging a stubborn bug took fewer episodes than the Dressrosa arc.</p>
+
+            <div class="poster-grid">
+              <figure class="poster-card" style="margin:0;">
+                <div class="poster-art">
+                  <img src="assets/img/one-piece.jpg" loading="lazy" data-i18n-alt="alt_poster_op" alt="One Piece poster featuring Monkey D. Luffy and the Straw Hat crew aboard the Going Merry">
+                </div>
+                <figcaption class="poster-meta">
+                  <span class="poster-title" data-i18n="poster_1_title">One Piece</span>
+                  <span class="poster-ep" data-i18n="poster_1_ep">~1,120 EPS · ONGOING</span>
+                  <p class="poster-note" data-i18n="poster_1_note">Still sailing the Grand Line — long arcs, unforgettable payoffs.</p>
+                </figcaption>
+              </figure>
+
+              <figure class="poster-card" style="margin:0;">
+                <div class="poster-art">
+                  <img src="assets/img/naruto.jpg" class="poster-img--left" loading="lazy" data-i18n-alt="alt_poster_naruto" alt="Naruto illustration showing young Naruto saluting alongside Shikamaru, Neji, Choji, and Kiba">
+                </div>
+                <figcaption class="poster-meta">
+                  <span class="poster-title" data-i18n="poster_2_title">Naruto</span>
+                  <span class="poster-ep" data-i18n="poster_2_ep">720 EPS · FINISHED</span>
+                  <p class="poster-note" data-i18n="poster_2_note">Finished from episode 1 to 720; direct spark for Shinobi: Combo Clash.</p>
+                </figcaption>
+              </figure>
+
+              <figure class="poster-card" style="margin:0;">
+                <div class="poster-art">
+                  <img src="assets/img/bakugan.jpg" loading="lazy" data-i18n-alt="alt_poster_bakugan" alt="Bakugan: Battle Brawlers promotional poster with Dan Kuso, the Battle Brawlers, and guardian Bakugans">
+                </div>
+                <figcaption class="poster-meta">
+                  <span class="poster-title" data-i18n="poster_3_title">Bakugan: Battle Brawlers</span>
+                  <span class="poster-ep" data-i18n="poster_3_ep">CHILDHOOD FIRST</span>
+                  <p class="poster-note" data-i18n="poster_3_note">The very first anime I watched as a kid — where the imagination started.</p>
+                </figcaption>
+              </figure>
+
+              <figure class="poster-card" style="margin:0;">
+                <div class="poster-art">
+                  <img src="assets/img/interstellar.jpg" loading="lazy" data-i18n-alt="alt_poster_cinema" alt="Interstellar poster showing an astronaut standing beneath the Gargantua black hole">
+                </div>
+                <figcaption class="poster-meta">
+                  <span class="poster-title" data-i18n="poster_4_title">Cinema &amp; Sci-Fi</span>
+                  <span class="poster-ep" data-i18n="poster_4_ep">FILMS &amp; CLASSICS</span>
+                  <p class="poster-note" data-i18n="poster_4_note">Favorites like Interstellar and classic films when I want a complete story in two hours.</p>
+                </figcaption>
+              </figure>
+            </div>
+
+            <div class="dream-block">
+              <span class="badge" data-i18n="dream_badge">JAPAN &amp; LONG-TERM VISION</span>
+              <h3 class="dream-title" data-i18n="dream_title">Japanese Culture &amp; A 30-Year Dream</h3>
+              <p class="dream-body" data-i18n="dream_body">I have admired Japanese culture since my teenage years. Bakugan was the very first anime of my childhood, and later Naruto completely captured my imagination. That sparked a long-term dream: building a virtual world where you can actually use Naruto techniques or throw Bakugans into battle. Even if AI takes 30 to 40 years to evolve that far, I genuinely believe I will build at least a working demo of that dream one day. Visiting Japan in person to explore its culture and historic landmarks is also high on my future list.</p>
+              <div class="chip-row">
+                <span class="chip chip--garnet" data-i18n="dream_chip_1">Bakugan &amp; Naruto</span>
+                <span class="chip chip--blue" data-i18n="dream_chip_2">AI Virtual World Demo</span>
+                <span class="chip" data-i18n="dream_chip_3">Visit Japan</span>
+              </div>
+              <figure class="dream-video-wrap">
+                <div class="dream-video-head">
+                  <span class="badge badge--blue" data-i18n="dream_video_badge">AI CONCEPT DEMO</span>
+                </div>
+                <video controls playsinline preload="metadata" class="dream-video">
+                  <source src="assets/video/dream-demo.mp4" type="video/mp4">
+                </video>
+                <figcaption class="dream-video-caption" data-i18n="dream_video_caption">AI Concept Demo: An AI-generated prototype preview showing how my dream game could look — a mixed-reality battle world with shinobi techniques and battle spheres.</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="editorial-card editorial-card--garnet reveal">
+            <div class="barca-layout">
+              <div class="barca-copy">
+                <span class="badge" data-i18n="barca_badge">FOOTBALL · BLAUGRANA</span>
+                <h2 data-i18n="barca_title">FC Barcelona &amp; Lionel Messi</h2>
+                <p class="muted" style="margin-bottom:0;" data-i18n="barca_body">I'm a lifelong FC Barcelona supporter who grew up watching Lionel Messi. This site borrows Barça's deep blue (#004D98) and garnet (#A50044) as quiet palette accents alongside two favorite club memories.</p>
+              </div>
+              <div class="barca-media">
+                <figure class="barca-card">
+                  <div class="barca-frame barca-frame--crest">
+                    <img src="assets/img/barca-crest.jpg" class="barca-img barca-img--crest" loading="lazy" data-i18n-alt="alt_barca_crest" alt="FC Barcelona crest emblem on a white frame">
+                  </div>
+                  <figcaption class="barca-cap" data-i18n="barca_cap_crest">FC Barcelona Crest</figcaption>
+                </figure>
+                <figure class="barca-card">
+                  <div class="barca-frame">
+                    <img src="assets/img/messi-ucl.jpg" class="barca-img barca-img--messi" loading="lazy" data-i18n-alt="alt_messi_ucl" alt="Lionel Messi wearing the number 10 FC Barcelona jersey lifting the UEFA Champions League trophy">
+                  </div>
+                  <figcaption class="barca-cap" data-i18n="barca_cap_messi">Messi · #10 UCL</figcaption>
+                </figure>
+              </div>
+            </div>
+          </article>
+
+          <article class="editorial-card reveal">
+            <span class="badge badge--sage" data-i18n="gym_badge">ROUTINE · STRENGTH</span>
+            <h2 data-i18n="gym_title">Gym &amp; Strength Training</h2>
+            <p class="muted" style="margin-bottom:0;" data-i18n="gym_body">I regularly train at the gym in my free time to build strength and reset my focus after long coding sessions. Consistent small progress works the same way on the barbell as it does in software.</p>
+          </article>
+
+          <article class="editorial-card reveal">
+            <div class="section-head">
+              <div style="display:flex; align-items:center; gap:10px;">
+                <svg width="26" height="26" viewBox="0 0 32 32" role="img" data-i18n-aria="alt_pick" aria-label="Hand-drawn guitar pick for songwriting notebook"><use href="#icon-pick"/></svg>
+                <h2 data-i18n="music_h2">Lyrics Notebook &amp; Music Tracks</h2>
+              </div>
+              <span class="section-kicker" data-i18n="music_kicker">ORIGINAL LYRICS · MP3 STUDIO</span>
+            </div>
+            <p class="muted" data-i18n="music_intro">I write song lyrics and turn them into full tracks using AI music tools. Below are real lyric excerpts from "Tell me" and "Локоны волос" paired with both playable MP3 tracks.</p>
+
+            <div class="lyrics-grid">
+              <div class="lyric-sheet">
+                <span class="lyric-lang-tag" data-i18n="lyric_1_tag">LYRIC EXCERPT · TELL ME (EN)</span>
+                <blockquote class="lyric-verse" lang="en">Just seeing your face!
+Hearing your voice!
+It’s the reason I’m alive tonight!</blockquote>
+                <p class="mono muted" style="margin:10px 0 0 0; font-size:0.75rem;" data-i18n="lyric_1_note">Excerpt from "Tell me" — English indie / synth-rock track below.</p>
+              </div>
+
+              <div class="lyric-sheet">
+                <span class="lyric-lang-tag" data-i18n="lyric_2_tag">LYRIC EXCERPT · ЛОКОНЫ ВОЛОС (RU)</span>
+                <blockquote class="lyric-verse" lang="ru">Стереть расстояние и сжечь все мосты,
+Остаться с тобою один на один.
+В этом шумном мире есть только ты —
+Мой самый чистый, родной дофамин.</blockquote>
+                <p class="mono muted" style="margin:10px 0 0 0; font-size:0.75rem;" data-i18n="lyric_2_note">Excerpt from "Локоны волос" — Russian lyric track below.</p>
+              </div>
+            </div>
+
+            <div class="tracks-grid">
+              <div class="track-card track-card--garnet" data-track="tell-me">
+                <audio class="track-audio" preload="metadata" src="assets/audio/tell-me.mp3"></audio>
+                <div class="track-top">
+                  <button type="button" class="track-play-btn" aria-pressed="false" data-i18n-aria="track_play_aria" aria-label="Play or pause track">▶</button>
+                  <div class="track-meta">
+                    <div class="track-title" data-i18n="track_1_title">Tell me</div>
+                    <div class="track-sub" data-i18n="track_1_sub">English indie / synth-rock · MP3 track</div>
+                  </div>
+                </div>
+                <div class="track-viz" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <div class="track-progress-row">
+                  <input type="range" class="track-seek" min="0" max="100" step="0.1" value="0" data-i18n-aria="track_seek_aria" aria-label="Seek track position">
+                </div>
+                <div class="track-footer">
+                  <span class="track-state" data-i18n="track_state_idle">Ready to play</span>
+                  <span class="track-time">0:00 / --:--</span>
+                </div>
+              </div>
+
+              <div class="track-card" data-track="lokony-volos">
+                <audio class="track-audio" preload="metadata" src="assets/audio/lokony-volos.mp3"></audio>
+                <div class="track-top">
+                  <button type="button" class="track-play-btn" aria-pressed="false" data-i18n-aria="track_play_aria" aria-label="Play or pause track">▶</button>
+                  <div class="track-meta">
+                    <div class="track-title" data-i18n="track_2_title">Локоны волос</div>
+                    <div class="track-sub" data-i18n="track_2_sub">Russian lyric track · MP3 track</div>
+                  </div>
+                </div>
+                <div class="track-viz" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <div class="track-progress-row">
+                  <input type="range" class="track-seek" min="0" max="100" step="0.1" value="0" data-i18n-aria="track_seek_aria" aria-label="Seek track position">
+                </div>
+                <div class="track-footer">
+                  <span class="track-state" data-i18n="track_state_idle">Ready to play</span>
+                  <span class="track-time">0:00 / --:--</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="editorial-card editorial-card--blue reveal">
+            <div class="section-head">
+              <h2 data-i18n="ach_h2">Honest Milestones &amp; Unofficial Achievements</h2>
+              <span class="section-kicker" data-i18n="ach_kicker">NO INVENTED TROPHIES</span>
+            </div>
+            <p class="muted" data-i18n="ach_intro">No big corporate titles yet — just the real milestones I worked for, paired with three unofficial achievements I still stand behind.</p>
+
+            <div class="scoreboard-grid">
+              <div class="score-column">
+                <span class="badge badge--blue" data-i18n="ach_real_h3">Real Milestones</span>
+                <ul class="score-list">
+                  <li>
+                    <strong data-i18n="ach_real_1_t">120 Points on the ENT</strong>
+                    <span class="muted" data-i18n="ach_real_1_d">Earned after focused preparation in Grades 10–11 at School #125 in Taraz.</span>
+                  </li>
+                  <li>
+                    <strong data-i18n="ach_real_2_t">KBTU Information Systems Admission</strong>
+                    <span class="muted" data-i18n="ach_real_2_d">3rd-year B.Sc. student at SITE (cohort 2024–2028).</span>
+                  </li>
+                  <li>
+                    <strong data-i18n="ach_real_3_t">AI Hackathons (Last Year)</strong>
+                    <span class="muted" data-i18n="ach_real_3_d">Rapid prototyping and teamwork practice across a couple of hackathons.</span>
+                  </li>
+                  <li>
+                    <strong data-i18n="ach_real_4_t">Teaching Younger School Classes</strong>
+                    <span class="muted" data-i18n="ach_real_4_d">Explained concepts and logic simply and patiently to younger students.</span>
+                  </li>
+                  <li>
+                    <strong data-i18n="ach_real_5_t">Summer Assistant (with My Brother)</strong>
+                    <span class="muted" data-i18n="ach_real_5_d">Supported my brother over the summer with daily organization and practical hands-on work.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="score-column score-column--ochre">
+                <span class="badge" data-i18n="ach_un_h3">Unofficial Achievements</span>
+                <ul class="score-list">
+                  <li>
+                    <strong data-i18n="ach_un_1_t">Asyk Master of Ashybulak</strong>
+                    <span class="muted" data-i18n="ach_un_1_d">Undefeated on dusty village courts in Zhambyl District.</span>
+                  </li>
+                  <li>
+                    <strong data-i18n="ach_un_2_t">1,840+ Anime Episodes Watched</strong>
+                    <span class="muted" data-i18n="ach_un_2_d">Finished Naruto (720) and still sailing with Luffy (~1,120+).</span>
+                  </li>
+                  <li>
+                    <strong data-i18n="ach_un_3_t">Survived CCNA Subnets</strong>
+                    <span class="muted" data-i18n="ach_un_3_d">Solved CIDR masks and Cisco Packet Tracer labs with sanity intact.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <svg id="scroll-ball" class="scroll-ball" viewBox="0 0 32 32" role="img" data-i18n-aria="alt_ball" aria-label="Hand-drawn Blaugrana-accented football rotating on scroll">
+    <use href="#icon-ball"/>
+  </svg>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footer_note">© 2026 Temirlan Islam · KBTU Editorial Workbench · MIT License</span>
+      <div class="footer-links">
+        <a href="https://github.com/temirlan-islam" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/temirlan-islam-0a8942335" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span data-i18n="footer_lang">Kazakh (native) · Russian (fluent) · English (fluent)</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

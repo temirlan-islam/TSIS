@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Grouped technical showcase: Shinobi: Combo Clash in Unity 2D, Arduino &amp; Electronics, Competitive Programming, Django REST &amp; PostgreSQL, and AI Hackathons.">
+  <title>Projects — Temirlan Islam</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23141413'/%3E%3Crect x='0' y='0' width='16' height='4' fill='%23004d98'/%3E%3Crect x='16' y='0' width='16' height='4' fill='%23a50044'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='monospace' font-weight='700' font-size='15' fill='%23f8f6f0'%3ETI%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <noscript><style>.reveal{opacity:1!important;transform:none!important;}</style></noscript>
+</head>
+<body data-page="proj">
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="icon-ninja" viewBox="0 0 32 32">
+      <rect x="6" y="4" width="20" height="22" rx="3" fill="#141413"/>
+      <rect x="6" y="10" width="20" height="6" fill="#f8f6f0"/>
+      <rect x="9" y="11.5" width="3.5" height="3.2" fill="#141413"/>
+      <rect x="19.5" y="11.5" width="3.5" height="3.2" fill="#141413"/>
+      <rect x="10" y="12" width="1.2" height="1.2" fill="#ffffff"/>
+      <rect x="20.5" y="12" width="1.2" height="1.2" fill="#ffffff"/>
+      <rect x="4" y="7.5" width="24" height="3.2" fill="#a50044"/>
+      <rect x="13" y="7.8" width="6" height="2.6" fill="#004d98"/>
+      <polygon points="26,8.5 31.5,5.5 30,11" fill="#a50044"/>
+      <polygon points="26,10.2 31,12.5 29.2,14" fill="#004d98"/>
+      <path d="M10 22h12" stroke="#524e47" stroke-width="1.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-circuit" viewBox="0 0 32 32">
+      <path d="M4 16h6l3-7 5 14 3-7h7" fill="none" stroke="#141413" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M10 6h6v4M16 26h7v-4" fill="none" stroke="#524e47" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="4" cy="16" r="2.6" fill="#004d98" stroke="#141413" stroke-width="1.4"/>
+      <circle cx="28" cy="16" r="2.6" fill="#a50044" stroke="#141413" stroke-width="1.4"/>
+      <circle cx="10" cy="6" r="1.8" fill="#ffffff" stroke="#141413" stroke-width="1.4"/>
+      <circle cx="23" cy="22" r="1.8" fill="#ffffff" stroke="#141413" stroke-width="1.4"/>
+    </symbol>
+    <symbol id="icon-ball" viewBox="0 0 32 32">
+      <circle cx="16" cy="16" r="13.5" fill="#ffffff" stroke="#141413" stroke-width="2.1"/>
+      <polygon points="16,9.5 21.8,13.7 19.6,20.5 12.4,20.5 10.2,13.7" fill="#004d98" stroke="#141413" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="M16 2.5v7M28 11.2l-6.2 2.5M24.2 26.8l-4.6-6.3M7.8 26.8l4.6-6.3M4 11.2l6.2 2.5" stroke="#a50044" stroke-width="1.9" stroke-linecap="round"/>
+      <circle cx="16" cy="15.6" r="1.4" fill="#ffffff"/>
+    </symbol>
+  </svg>
+
+  <a href="#main" class="skip-link" data-i18n="skip_link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" data-nav-link data-base-href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">TI</span>
+        <span data-i18n="site_brand">Temirlan Islam</span>
+      </a>
+      <nav id="main-nav" class="main-nav" data-i18n-aria="nav_aria" aria-label="Main navigation">
+        <a href="index.html" data-nav-link data-base-href="index.html" data-i18n="nav_home">Home</a>
+        <a href="education.html" data-nav-link data-base-href="education.html" data-i18n="nav_edu">Education</a>
+        <a href="projects.html" data-nav-link data-base-href="projects.html" aria-current="page" data-i18n="nav_proj">Projects</a>
+        <a href="beyond.html" data-nav-link data-base-href="beyond.html" data-i18n="nav_beyond">Beyond Code</a>
+        <a href="contact.html" data-nav-link data-base-href="contact.html" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="header-controls">
+        <div class="lang-switcher" role="group" data-i18n-aria="lang_aria" aria-label="Language selector">
+          <button type="button" class="lang-btn" data-lang="kk" aria-pressed="false">ҚАЗ</button>
+          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">РУС</button>
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">ENG</button>
+        </div>
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" data-i18n-aria="menu_aria" aria-label="Toggle navigation menu">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-section">
+      <div class="container page-shell">
+        <aside class="profile-rail reveal">
+          <div class="profile-card">
+            <img src="assets/img/avatar.jpg" width="88" height="88" class="profile-avatar-img" data-i18n-alt="alt_avatar" alt="Portrait of Temirlan Islam standing by a window at KBTU">
+            <h2 class="profile-name" data-i18n="site_brand">Temirlan Islam</h2>
+            <p class="profile-role" data-i18n="rail_role">3rd-Year Information Systems · KBTU (SITE)</p>
+
+            <ul class="rail-list">
+              <li>
+                <span class="rail-key" data-i18n="rail_k_eng">Engineering</span>
+                <span data-i18n="rail_v_eng">KBTU IS · Unity 2D · Arduino · Django &amp; PostgreSQL</span>
+              </li>
+              <li>
+                <span class="rail-key" data-i18n="rail_k_teach">Teaching &amp; Work</span>
+                <span data-i18n="rail_v_teach">Summer assistant (with my brother) · Younger classes</span>
+              </li>
+              <li>
+                <span class="rail-key" data-i18n="rail_k_now">Building Now</span>
+                <span data-i18n="rail_v_now">Shinobi: Combo Clash, REST APIs &amp; desk electronics</span>
+              </li>
+              <li>
+                <span class="rail-key" data-i18n="rail_k_lang">Languages</span>
+                <span data-i18n="rail_v_lang">Kazakh (native) · Russian (fluent) · English (fluent)</span>
+              </li>
+            </ul>
+
+            <div class="rail-links">
+              <a href="https://github.com/temirlan-islam" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://www.linkedin.com/in/temirlan-islam-0a8942335" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="contact.html" data-nav-link data-base-href="contact.html" data-i18n="nav_contact">Contact</a>
+            </div>
+          </div>
+        </aside>
+
+        <div class="editorial-main">
+          <div class="page-intro" style="margin-bottom:0;">
+            <span class="badge badge--blue" data-i18n="proj_badge">GROUPED SHOWCASE</span>
+            <h1 data-i18n="proj_h1">Projects &amp; Engineering</h1>
+            <p class="muted" style="margin-bottom:0;" data-i18n="proj_intro">A distraction-free index of what I build and practice — solo game mechanics, desk hardware, algorithmic drills, backend coursework, and hackathon prototyping.</p>
+          </div>
+
+          <div>
+            <div class="filter-toolbar">
+              <div class="filter-bar" role="group" data-i18n-aria="filter_aria" aria-label="Filter projects by topic">
+                <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true" data-i18n="filter_all">All</button>
+                <button type="button" class="filter-btn" data-filter="game" aria-pressed="false" data-i18n="filter_game">Game Dev</button>
+                <button type="button" class="filter-btn" data-filter="backend" aria-pressed="false" data-i18n="filter_backend">Backend &amp; DB</button>
+                <button type="button" class="filter-btn" data-filter="hardware" aria-pressed="false" data-i18n="filter_hardware">Hardware</button>
+                <button type="button" class="filter-btn" data-filter="algo" aria-pressed="false" data-i18n="filter_algo">Algorithms &amp; AI</button>
+              </div>
+              <span id="project-count" class="project-count" aria-live="polite">Showing 5 of 5 entries</span>
+            </div>
+
+            <div class="project-list">
+              <article class="editorial-card editorial-card--garnet project-card reveal" data-category="game">
+                <div class="project-meta-col">
+                  <span class="project-num" aria-hidden="true">01 / 05</span>
+                  <span class="badge" style="margin-bottom:4px; align-self:flex-start;" data-i18n="proj_1_cat">GAME DEV · SOLO</span>
+                  <div class="project-icon-row">
+                    <svg width="26" height="26" viewBox="0 0 32 32" role="img" data-i18n-aria="alt_ninja" aria-label="Pixel-art shinobi badge for Shinobi: Combo Clash"><use href="#icon-ninja"/></svg>
+                  </div>
+                </div>
+                <div>
+                  <h2 data-i18n="proj_1_title">Shinobi: Combo Clash</h2>
+                  <p class="muted" data-i18n="proj_1_desc">Solo Unity 2D fighting game built to practice game loops, responsive character movement, combo chains, combat states, and 2D physics.</p>
+                  <div class="chip-row">
+                    <span class="chip chip--garnet">Unity 2D</span>
+                    <span class="chip">C#</span>
+                    <span class="chip">Finite State Machine</span>
+                    <span class="chip">2D Physics</span>
+                  </div>
+                  <div class="project-actions">
+                    <button type="button" class="project-details-btn" aria-expanded="false" aria-controls="extra-1">
+                      <span class="caret" aria-hidden="true">▸</span>
+                      <span class="toggle-label" data-i18n="proj_toggle_open">Architecture notes</span>
+                    </button>
+                    <a href="https://github.com/temirlan-islam/unity_project-" target="_blank" rel="noopener noreferrer" class="project-repo-link" data-i18n="proj_repo_btn">GitHub Repo ↗</a>
+                  </div>
+                  <div id="extra-1" class="project-extra" hidden data-i18n="proj_1_extra">Architecture note: Custom finite state machine covering idle, dash, attack startup, active hitbox frames, blocking, and hitstun without relying on external fighting-game templates.</div>
+                </div>
+              </article>
+
+              <article class="editorial-card editorial-card--blue project-card reveal" data-category="backend">
+                <div class="project-meta-col">
+                  <span class="project-num" aria-hidden="true">02 / 05</span>
+                  <span class="badge badge--blue" style="margin-bottom:0; align-self:flex-start;" data-i18n="proj_2_cat">WEB DEV · FULL-STACK</span>
+                </div>
+                <div>
+                  <h2 data-i18n="proj_2_title">TaskPro — Angular &amp; Django REST Web App</h2>
+                  <p class="muted" data-i18n="proj_2_desc">Full-stack task manager built with Angular 19 and Django REST Framework — featuring JWT auth, task CRUD with priorities and categories, dashboard stats, an AI task advisor, and PostgreSQL/SQL coursework schemas.</p>
+                  <div class="chip-row">
+                    <span class="chip chip--blue">Angular 19</span>
+                    <span class="chip chip--blue">Django REST</span>
+                    <span class="chip">TypeScript</span>
+                    <span class="chip">JWT</span>
+                    <span class="chip">PostgreSQL / SQL</span>
+                  </div>
+                  <div class="project-actions">
+                    <button type="button" class="project-details-btn" aria-expanded="false" aria-controls="extra-2">
+                      <span class="caret" aria-hidden="true">▸</span>
+                      <span class="toggle-label" data-i18n="proj_toggle_open">Architecture notes</span>
+                    </button>
+                    <a href="https://github.com/temirlan-islam/web_dev_project" target="_blank" rel="noopener noreferrer" class="project-repo-link" data-i18n="proj_repo_btn">GitHub Repo ↗</a>
+                  </div>
+                  <div id="extra-2" class="project-extra" hidden data-i18n="proj_2_extra">Architecture note: Angular 19 SPA (TypeScript, AuthGuard, JWT HTTP interceptors, user profile uploads) paired with Django 4.2 + DRF serializers, SimpleJWT endpoints, Postman API collection, and relational SQL schema practice.</div>
+                </div>
+              </article>
+
+              <article class="editorial-card project-card reveal" data-category="hardware">
+                <div class="project-meta-col">
+                  <span class="project-num" aria-hidden="true">03 / 05</span>
+                  <span class="badge badge--sage" style="margin-bottom:4px; align-self:flex-start;" data-i18n="proj_3_cat">HARDWARE</span>
+                  <div class="project-icon-row">
+                    <svg width="26" height="26" viewBox="0 0 32 32" role="img" data-i18n-aria="alt_circuit" aria-label="Hand-drawn circuit-trace icon for Arduino and electronics"><use href="#icon-circuit"/></svg>
+                  </div>
+                </div>
+                <div>
+                  <h2 data-i18n="proj_3_title">Arduino &amp; Electronics Experiments</h2>
+                  <p class="muted" data-i18n="proj_3_desc">Hands-on microcontroller, LED, actuator, and sensor experiments wired up on my desk.</p>
+                  <div class="chip-row">
+                    <span class="chip">Arduino C++</span>
+                    <span class="chip">PWM &amp; Sensors</span>
+                    <span class="chip">Serial Debug</span>
+                  </div>
+                  <button type="button" class="project-details-btn" aria-expanded="false" aria-controls="extra-3">
+                    <span class="caret" aria-hidden="true">▸</span>
+                    <span class="toggle-label" data-i18n="proj_toggle_open">Architecture notes</span>
+                  </button>
+                  <div id="extra-3" class="project-extra" hidden data-i18n="proj_3_extra">Architecture note: Breadboard circuits, PWM signal control, sensor calibration, and live Serial Monitor debugging to diagnose noisy readings.</div>
+                </div>
+              </article>
+
+              <article class="editorial-card project-card reveal" data-category="algo">
+                <div class="project-meta-col">
+                  <span class="project-num" aria-hidden="true">04 / 05</span>
+                  <span class="badge badge--muted" style="margin-bottom:0; align-self:flex-start;" data-i18n="proj_4_cat">ALGORITHMS</span>
+                </div>
+                <div>
+                  <h2 data-i18n="proj_4_title">Competitive Programming Practice</h2>
+                  <p class="muted" data-i18n="proj_4_desc">Ongoing algorithmic problem-solving practice in C++ and Python across graphs, dynamic programming, and greedy methods.</p>
+                  <div class="chip-row">
+                    <span class="chip">C++</span>
+                    <span class="chip">Python</span>
+                    <span class="chip chip--blue">Graphs &amp; DP</span>
+                  </div>
+                  <button type="button" class="project-details-btn" aria-expanded="false" aria-controls="extra-4">
+                    <span class="caret" aria-hidden="true">▸</span>
+                    <span class="toggle-label" data-i18n="proj_toggle_open">Architecture notes</span>
+                  </button>
+                  <div id="extra-4" class="project-extra" hidden data-i18n="proj_4_extra">Architecture note: Builds fast intuition for edge cases — off-by-one bounds, empty inputs, and time/memory constraints — directly useful in backend and game code.</div>
+                </div>
+              </article>
+
+              <article class="editorial-card project-card reveal" data-category="algo">
+                <div class="project-meta-col">
+                  <span class="project-num" aria-hidden="true">05 / 05</span>
+                  <span class="badge badge--ochre" style="margin-bottom:0; align-self:flex-start;" data-i18n="proj_5_cat">AI HACKATHONS · FLUTTER</span>
+                </div>
+                <div>
+                  <h2 data-i18n="proj_5_title">AI Hackathons — Finance Assistant (Flutter + DeepSeek AI)</h2>
+                  <p class="muted" data-i18n="proj_5_desc">Cross-platform Flutter app built for an AI hackathon: imports bank CSV statements, categorizes expenses automatically, tracks subscriptions, forecasts spending, and gives financial tips via the DeepSeek API.</p>
+                  <div class="chip-row">
+                    <span class="chip chip--blue">Flutter / Dart</span>
+                    <span class="chip chip--garnet">DeepSeek API</span>
+                    <span class="chip">CSV Parser</span>
+                    <span class="chip">Provider</span>
+                  </div>
+                  <div class="project-actions">
+                    <button type="button" class="project-details-btn" aria-expanded="false" aria-controls="extra-5">
+                      <span class="caret" aria-hidden="true">▸</span>
+                      <span class="toggle-label" data-i18n="proj_toggle_open">Architecture notes</span>
+                    </button>
+                    <a href="https://github.com/temirlan-islam/hackatonon-" target="_blank" rel="noopener noreferrer" class="project-repo-link" data-i18n="proj_repo_btn">GitHub Repo ↗</a>
+                  </div>
+                  <div id="extra-5" class="project-extra" hidden data-i18n="proj_5_extra">Architecture note: Flutter &amp; Dart app using Provider state management, file_picker + csv statement parsing, and REST calls to DeepSeek — built as a real working hackathon demo with no invented trophies.</div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <svg id="scroll-ball" class="scroll-ball" viewBox="0 0 32 32" role="img" data-i18n-aria="alt_ball" aria-label="Hand-drawn Blaugrana-accented football rotating on scroll">
+    <use href="#icon-ball"/>
+  </svg>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footer_note">© 2026 Temirlan Islam · KBTU Editorial Workbench · MIT License</span>
+      <div class="footer-links">
+        <a href="https://github.com/temirlan-islam" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/temirlan-islam-0a8942335" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span data-i18n="footer_lang">Kazakh (native) · Russian (fluent) · English (fluent)</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

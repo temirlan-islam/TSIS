@@ -1,0 +1,36 @@
+:root {
+  /* Calm Editorial Paper & Ink Palette */
+  --paper: #f8f6f0;
+  --paper-card: #ffffff;
+  --paper-subtle: #f1eee5;
+  --ink: #141413;
+  --ink-muted: #524e47;
+  --rule: #d9d4c7;
+
+  /* FC Barcelona Blaugrana Accents (palette only, zero club crests) */
+  --accent-blue: #004d98;
+  --accent-blue-hover: #003a75;
+  --blue-soft: #eef4fb;
+  --accent: #a50044;
+  --accent-soft: #f9eaf0;
+
+  /* Restrained Notebook Tints */
+  --sage-soft: #edf3ec;
+  --sage-ink: #244a2f;
+  --ochre-soft: #f7f0dc;
+  --ochre-ink: #64450b;
+
+  /* Subtle Tactile Framing (no bloated shadows) */
+  --shadow-soft: 0 1px 2px rgba(20, 20, 19, 0.05);
+  --shadow-editorial: 2px 2px 0 rgba(20, 20, 19, 0.12);
+
+  /* Typography — verified Kazakh Cyrillic support (ә ғ қ ң ө ұ ү һ і) */
+  --font-display: 'Bitter', 'PT Serif', Georgia, serif;
+  --font-body: 'Golos Text', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  /* Layout & Motion */
+  --radius: 6px;
+  --max-w: 1120px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}

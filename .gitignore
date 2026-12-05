@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+02_Source_v2/
+submission/
+.DS_Store
+Thumbs.db

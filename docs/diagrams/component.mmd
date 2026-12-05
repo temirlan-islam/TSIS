@@ -1,0 +1,50 @@
+flowchart TD
+  subgraph Hosting["Static Delivery (file:// or InfinityFree htdocs/ HTTPS)"]
+    subgraph Pages["5 Semantic HTML5 Pages"]
+      P1["index.html\nMihail Eric Sticky Rail + Currently + Short Timeline"]
+      P2["education.html\nKarpathy Chronological Timeline + 6 KBTU Courses"]
+      P3["projects.html\nLex Fridman Grouped Showcase (5 Filtered Tracks)"]
+      P4["beyond.html\nAnime Cover Gallery + 1,840+ Counter + Lyrics + Scoreboard"]
+      P5["contact.html\nEmail Reveal/Copy + Honeypot Form + Privacy Ethics"]
+    end
+
+    subgraph Styles["4 Modular CSS3 Files"]
+      C1["css/tokens.css\n#F8F6F0 Paper, #FFFFFF Cards, #004D98 / #A50044 Blaugrana"]
+      C2["css/base.css\nBitter / Golos Text / JetBrains Mono + A11y"]
+      C3["css/components.css\nClean Header, Editorial Cards, Reduced Motion"]
+      C4["css/pages.css\nSticky Rail, Karpathy Timeline, Grouped Projects, Posters"]
+    end
+
+    subgraph Scripts["3 Modular Vanilla JS Modules"]
+      J1["js/i18n.js\nwindow.WORKBENCH_I18N (KK/RU/EN)"]
+      J2["js/main.js\ni18n Sync, Drawer, Reveals, Scroll Ball, Filters, Counter, HTML5 Audio"]
+      J4["js/contact.js\nOn-Demand Email Reveal/Copy & Honeypot Validation"]
+    end
+
+    subgraph Assets["Media Assets & Automated QA"]
+      A1["assets/doodles.svg + assets/img/* + assets/audio/* + assets/video/*\nLocal SVG, Photos, MP3 & MP4 Media"]
+      T1["tests/test_site.py\n19 Automated unittest Checks"]
+    end
+  end
+
+  subgraph BrowserAPIs["Browser Runtime APIs"]
+    B1["URLSearchParams & history.replaceState"]
+    B2["localStorage (try/catch guarded)"]
+    B3["IntersectionObserver & requestAnimationFrame"]
+    B4["HTML5 Audio API (&lt;audio&gt;)"]
+  end
+
+  Pages --> Styles
+  Pages --> Assets
+  P1 --> J1 & J2
+  P2 --> J1 & J2
+  P3 --> J1 & J2
+  P4 --> J1 & J2
+  P5 --> J1 & J2 & J4
+
+  J2 --> J1
+  J2 --> B1 & B2 & B3 & B4
+  J4 --> J1
+  T1 -.->|"verifies"| Pages
+  T1 -.->|"verifies"| Styles
+  T1 -.->|"verifies"| Scripts
