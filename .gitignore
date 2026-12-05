@@ -1,6 +1,6 @@
 __pycache__/
 *.pyc
 02_Source_v2/
-submission/
+submission/_tmp/
 .DS_Store
 Thumbs.db
