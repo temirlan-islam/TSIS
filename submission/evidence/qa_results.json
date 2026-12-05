@@ -1,0 +1,957 @@
+{
+  "unittest": {
+    "returncode": 0,
+    "count": 19,
+    "reportedTimeSec": 0.059,
+    "status": "OK"
+  },
+  "contrast": [
+    {
+      "pair": "Primary body text",
+      "fgToken": "--ink",
+      "fgHex": "#141413",
+      "bgToken": "--paper",
+      "bgHex": "#F8F6F0",
+      "ratio": 17.06,
+      "passAANormal": true,
+      "passAAANormal": true,
+      "usage": "Body copy on warm paper"
+    },
+    {
+      "pair": "Primary text on card",
+      "fgToken": "--ink",
+      "fgHex": "#141413",
+      "bgToken": "--paper-card",
+      "bgHex": "#FFFFFF",
+      "ratio": 18.43,
+      "passAANormal": true,
+      "passAAANormal": true,
+      "usage": "Headings & copy on cards"
+    },
+    {
+      "pair": "Muted metadata on paper",
+      "fgToken": "--ink-muted",
+      "fgHex": "#524E47",
+      "bgToken": "--paper",
+      "bgHex": "#F8F6F0",
+      "ratio": 7.65,
+      "passAANormal": true,
+      "passAAANormal": true,
+      "usage": "Timestamps, labels & captions"
+    },
+    {
+      "pair": "Muted metadata on card",
+      "fgToken": "--ink-muted",
+      "fgHex": "#524E47",
+      "bgToken": "--paper-card",
+      "bgHex": "#FFFFFF",
+      "ratio": 8.27,
+      "passAANormal": true,
+      "passAAANormal": true,
+      "usage": "Card subtitles & nav links"
+    },
+    {
+      "pair": "Primary link on paper",
+      "fgToken": "--accent-blue",
+      "fgHex": "#004D98",
+      "bgToken": "--paper",
+      "bgHex": "#F8F6F0",
+      "ratio": 7.73,
+      "passAANormal": true,
+      "passAAANormal": true,
+      "usage": "Links & interactive accents"
+    },
+    {
+      "pair": "Primary link on card",
+      "fgToken": "--accent-blue",
+      "fgHex": "#004D98",
+      "bgToken": "--paper-card",
+      "bgHex": "#FFFFFF",
+      "ratio": 8.35,
+      "passAANormal": true,
+      "passAAANormal": true,
+      "usage": "Project links & active nav"
+    },
+    {
+      "pair": "Blue badge on soft blue",
+      "fgToken": "--accent-blue",
+      "fgHex": "#004D98",
+      "bgToken": "--blue-soft",
+      "bgHex": "#EEF4FB",
+      "ratio": 7.54,
+      "passAANormal": true,
+      "passAAANormal": true,
+      "usage": "Blue badges & focus pills"
+    },
+    {
+      "pair": "Garnet highlight on paper",
+      "fgToken": "--accent",
+      "fgHex": "#A50044",
+      "bgToken": "--paper",
+      "bgHex": "#F8F6F0",
+      "ratio": 7.24,
+      "passAANormal": true,
+      "passAAANormal": true,
+      "usage": "Blaugrana highlight labels"
+    },
+    {
+      "pair": "Garnet badge on soft rose",
+      "fgToken": "--accent",
+      "fgHex": "#A50044",
+      "bgToken": "--accent-soft",
+      "bgHex": "#F9EAF0",
+      "ratio": 6.73,
+      "passAANormal": true,
+      "passAAANormal": false,
+      "usage": "120 ENT & highlight badges"
+    },
+    {
+      "pair": "Sage badge text",
+      "fgToken": "--sage-ink",
+      "fgHex": "#244A2F",
+      "bgToken": "--sage-soft",
+      "bgHex": "#EDF3EC",
+      "ratio": 8.89,
+      "passAANormal": true,
+      "passAAANormal": true,
+      "usage": "Teaching / success badges"
+    },
+    {
+      "pair": "Ochre badge text",
+      "fgToken": "--ochre-ink",
+      "fgHex": "#64450B",
+      "bgToken": "--ochre-soft",
+      "bgHex": "#F7F0DC",
+      "ratio": 7.7,
+      "passAANormal": true,
+      "passAAANormal": true,
+      "usage": "Hardware / amber badges"
+    },
+    {
+      "pair": "Primary button label",
+      "fgToken": "#ffffff",
+      "fgHex": "#FFFFFF",
+      "bgToken": "--accent-blue",
+      "bgHex": "#004D98",
+      "ratio": 8.35,
+      "passAANormal": true,
+      "passAAANormal": true,
+      "usage": "Active lang & primary buttons"
+    },
+    {
+      "pair": "Garnet button label",
+      "fgToken": "#ffffff",
+      "fgHex": "#FFFFFF",
+      "bgToken": "--accent",
+      "bgHex": "#A50044",
+      "ratio": 7.83,
+      "passAANormal": true,
+      "passAAANormal": true,
+      "usage": "AI / action buttons"
+    }
+  ],
+  "http_matrix": [
+    {
+      "viewport": "desktop",
+      "page": "index.html",
+      "lang": "kk",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "kk",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "desktop",
+      "page": "index.html",
+      "lang": "ru",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "ru",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "desktop",
+      "page": "index.html",
+      "lang": "en",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "en",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "desktop",
+      "page": "education.html",
+      "lang": "kk",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "kk",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "desktop",
+      "page": "education.html",
+      "lang": "ru",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "ru",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "desktop",
+      "page": "education.html",
+      "lang": "en",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "en",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "desktop",
+      "page": "projects.html",
+      "lang": "kk",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "kk",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "desktop",
+      "page": "projects.html",
+      "lang": "ru",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "ru",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "desktop",
+      "page": "projects.html",
+      "lang": "en",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "en",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "desktop",
+      "page": "beyond.html",
+      "lang": "kk",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "kk",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "desktop",
+      "page": "beyond.html",
+      "lang": "ru",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "ru",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "desktop",
+      "page": "beyond.html",
+      "lang": "en",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "en",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "desktop",
+      "page": "contact.html",
+      "lang": "kk",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "kk",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "desktop",
+      "page": "contact.html",
+      "lang": "ru",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "ru",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "desktop",
+      "page": "contact.html",
+      "lang": "en",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "en",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "mobile",
+      "page": "index.html",
+      "lang": "kk",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "kk",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "mobile",
+      "page": "index.html",
+      "lang": "ru",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "ru",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "mobile",
+      "page": "index.html",
+      "lang": "en",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "en",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "mobile",
+      "page": "education.html",
+      "lang": "kk",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "kk",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "mobile",
+      "page": "education.html",
+      "lang": "ru",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "ru",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "mobile",
+      "page": "education.html",
+      "lang": "en",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "en",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "mobile",
+      "page": "projects.html",
+      "lang": "kk",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "kk",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "mobile",
+      "page": "projects.html",
+      "lang": "ru",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "ru",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "mobile",
+      "page": "projects.html",
+      "lang": "en",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "en",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "mobile",
+      "page": "beyond.html",
+      "lang": "kk",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "kk",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "mobile",
+      "page": "beyond.html",
+      "lang": "ru",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "ru",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "mobile",
+      "page": "beyond.html",
+      "lang": "en",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "en",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "mobile",
+      "page": "contact.html",
+      "lang": "kk",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "kk",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "mobile",
+      "page": "contact.html",
+      "lang": "ru",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "ru",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    },
+    {
+      "viewport": "mobile",
+      "page": "contact.html",
+      "lang": "en",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "en",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflow": false,
+      "avatarOk": true,
+      "skipLinkOk": true,
+      "landmarksOk": true,
+      "navLangOk": true
+    }
+  ],
+  "file_matrix": [
+    {
+      "page": "index.html",
+      "lang": "kk",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "kk",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "inlineSymbols": 1,
+      "navLangOk": true
+    },
+    {
+      "page": "index.html",
+      "lang": "ru",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "ru",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "inlineSymbols": 1,
+      "navLangOk": true
+    },
+    {
+      "page": "index.html",
+      "lang": "en",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "en",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "inlineSymbols": 1,
+      "navLangOk": true
+    },
+    {
+      "page": "education.html",
+      "lang": "kk",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "kk",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "inlineSymbols": 1,
+      "navLangOk": true
+    },
+    {
+      "page": "education.html",
+      "lang": "ru",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "ru",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "inlineSymbols": 1,
+      "navLangOk": true
+    },
+    {
+      "page": "education.html",
+      "lang": "en",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "en",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "inlineSymbols": 1,
+      "navLangOk": true
+    },
+    {
+      "page": "projects.html",
+      "lang": "kk",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "kk",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "inlineSymbols": 3,
+      "navLangOk": true
+    },
+    {
+      "page": "projects.html",
+      "lang": "ru",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "ru",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "inlineSymbols": 3,
+      "navLangOk": true
+    },
+    {
+      "page": "projects.html",
+      "lang": "en",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "en",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "inlineSymbols": 3,
+      "navLangOk": true
+    },
+    {
+      "page": "beyond.html",
+      "lang": "kk",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "kk",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "inlineSymbols": 2,
+      "navLangOk": true
+    },
+    {
+      "page": "beyond.html",
+      "lang": "ru",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "ru",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "inlineSymbols": 2,
+      "navLangOk": true
+    },
+    {
+      "page": "beyond.html",
+      "lang": "en",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "en",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "inlineSymbols": 2,
+      "navLangOk": true
+    },
+    {
+      "page": "contact.html",
+      "lang": "kk",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "kk",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "inlineSymbols": 1,
+      "navLangOk": true
+    },
+    {
+      "page": "contact.html",
+      "lang": "ru",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "ru",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "inlineSymbols": 1,
+      "navLangOk": true
+    },
+    {
+      "page": "contact.html",
+      "lang": "en",
+      "errors": 0,
+      "errorMessages": [],
+      "htmlLang": "en",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "avatarOk": true,
+      "inlineSymbols": 1,
+      "navLangOk": true
+    }
+  ],
+  "interactions": {
+    "langSwitch": {
+      "sequence": {
+        "kk": {
+          "lang": "kk",
+          "title": "Ислам Темірлан — Бағдарламалау және студенттік шеберхана"
+        },
+        "ru": {
+          "lang": "ru",
+          "title": "Темирлан Ислам — Разработка и личный верстак"
+        },
+        "en": {
+          "lang": "en",
+          "title": "Temirlan Islam — Software Engineering & Student Workbench"
+        }
+      },
+      "crossPageHttpLangAfterClick": "kk",
+      "crossPageFileLangAfterClick": "kk",
+      "fileNavEndsWithLangKk": true
+    },
+    "projects": {
+      "filters": {
+        "all": {
+          "visibleCards": 5,
+          "countText": "Showing 5 of 5 entries"
+        },
+        "game": {
+          "visibleCards": 1,
+          "countText": "Showing 1 of 5 entries"
+        },
+        "backend": {
+          "visibleCards": 1,
+          "countText": "Showing 1 of 5 entries"
+        },
+        "hardware": {
+          "visibleCards": 1,
+          "countText": "Showing 1 of 5 entries"
+        },
+        "algo": {
+          "visibleCards": 2,
+          "countText": "Showing 2 of 5 entries"
+        }
+      },
+      "detailsBefore": "false",
+      "detailsAfter": "true",
+      "panelHiddenAfterClick": false
+    },
+    "beyondMedia": {
+      "posters": [
+        {
+          "src": "assets/img/one-piece.jpg",
+          "naturalWidth": 560,
+          "naturalHeight": 800
+        },
+        {
+          "src": "assets/img/naruto.jpg",
+          "naturalWidth": 736,
+          "naturalHeight": 644
+        },
+        {
+          "src": "assets/img/bakugan.jpg",
+          "naturalWidth": 696,
+          "naturalHeight": 1024
+        },
+        {
+          "src": "assets/img/interstellar.jpg",
+          "naturalWidth": 682,
+          "naturalHeight": 1024
+        }
+      ],
+      "barca": [
+        {
+          "src": "assets/img/barca-crest.jpg",
+          "naturalWidth": 736,
+          "naturalHeight": 981
+        },
+        {
+          "src": "assets/img/messi-ucl.jpg",
+          "naturalWidth": 576,
+          "naturalHeight": 1024
+        }
+      ],
+      "video": {
+        "src": "assets/video/dream-demo.mp4",
+        "readyState": 4,
+        "width": 1280,
+        "height": 720,
+        "duration": 10
+      },
+      "audios": [
+        {
+          "src": "assets/audio/tell-me.mp3",
+          "duration": 168.4,
+          "readyState": 4
+        },
+        {
+          "src": "assets/audio/lokony-volos.mp3",
+          "duration": 218,
+          "readyState": 4
+        }
+      ],
+      "track0StartedPlaying": true,
+      "track0PausedAfterTrack1Play": true,
+      "track1Playing": true
+    },
+    "contact": {
+      "rawEmailVisibleOnLoad": false,
+      "invalidFormErrors": [
+        "Please enter at least 2 characters for your name.",
+        "Please enter a valid email address.",
+        "Please write at least 10 characters in your message."
+      ],
+      "honeypotRejectionStatus": "Automated submission blocked by honeypot field.",
+      "validFormStatus": "Validated locally! Since this is a static HTTPS site without a mail server, click Reveal Email on the left to send your note directly.",
+      "revealWorked": true,
+      "copyButtonTextAfterClick": "Copied!"
+    },
+    "mobileDrawer": {
+      "afterClick": {
+        "expanded": "true",
+        "openClass": true
+      },
+      "afterEscape": {
+        "expanded": "false",
+        "openClass": false
+      }
+    }
+  },
+  "live_probe": {
+    "url": "https://tmrln.freedev.app/",
+    "reachable": true,
+    "status": 200,
+    "finalUrl": "https://tmrln.freedev.app/?i=1&lang=en",
+    "title": "Temirlan Islam — Software Engineering & Student Workbench",
+    "hasMain": true,
+    "hasRail": true,
+    "bodyLen": 2031
+  },
+  "screenshots": [
+    "index_kk_1280x800_file.png",
+    "index_en_1280x800_http.png",
+    "education_en_1280x800_http.png",
+    "projects_en_1280x800_http.png",
+    "beyond-posters_en_1280x800_http.png",
+    "beyond-media_en_1280x800_http.png",
+    "beyond-audio_en_1280x800_http.png",
+    "contact_en_1280x800_http.png",
+    "index_kk_360x780_http.png",
+    "education_en_360x780_http.png",
+    "projects_ru_360x780_http.png",
+    "beyond_en_360x780_http.png",
+    "contact_en_360x780_http.png",
+    "uml_use_case.png",
+    "uml_component.png"
+  ]
+}

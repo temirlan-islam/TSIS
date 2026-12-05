@@ -1,0 +1,43 @@
+test_01_utf8_and_html_structure (__main__.TestWorkbenchPortfolio.test_01_utf8_and_html_structure)
+All repository text files decode cleanly as UTF-8 and every HTML page declares HTML5 + UTF-8. ... ok
+test_02_landmarks_and_skip_link (__main__.TestWorkbenchPortfolio.test_02_landmarks_and_skip_link)
+All 5 pages expose semantic landmarks, skip-to-content link, aria-current, and scroll football. ... ok
+test_03_relative_paths_and_no_mixed_content (__main__.TestWorkbenchPortfolio.test_03_relative_paths_and_no_mixed_content)
+Relative paths work on file:// and HTTPS with zero broken local assets and zero http:// mixed content. ... ok
+test_04_i18n_key_parity (__main__.TestWorkbenchPortfolio.test_04_i18n_key_parity)
+KK, RU, and EN dictionaries have 100% key parity and cover every HTML data-i18n* attribute. ... ok
+test_05_kazakh_cyrillic_and_auyl_vocabulary (__main__.TestWorkbenchPortfolio.test_05_kazakh_cyrillic_and_auyl_vocabulary)
+Kazakh locale includes all 9 Kazakh Cyrillic letters and authentic Ashybulak / asyk vocabulary. ... ok
+test_06_zero_forbidden_private_info (__main__.TestWorkbenchPortfolio.test_06_zero_forbidden_private_info)
+No phone numbers, street/house addresses, 12-digit IINs, GPA scores, or raw email in HTML. ... ok
+test_07_zero_robotics_references (__main__.TestWorkbenchPortfolio.test_07_zero_robotics_references)
+Strictly zero mentions of robotics, WRO, LEGO, or SPIKE across all source and documentation files. ... ok
+test_08_zero_placeholders_and_cliches (__main__.TestWorkbenchPortfolio.test_08_zero_placeholders_and_cliches)
+Zero [TODO] placeholders, Lorem Ipsum, or banned AI portfolio clichés. ... ok
+test_09_factual_completeness (__main__.TestWorkbenchPortfolio.test_09_factual_completeness)
+Key personal facts appear accurately across the five pages. ... ok
+test_10_accessible_media_and_aria (__main__.TestWorkbenchPortfolio.test_10_accessible_media_and_aria)
+All SVG role=img elements carry localized aria-labels and interactive toggles declare ARIA states. ... ok
+test_11_responsive_motion_and_palette (__main__.TestWorkbenchPortfolio.test_11_responsive_motion_and_palette)
+CSS defines calm paper/ink/Blaugrana tokens, responsive rules, focus-visible, and safe motion. ... ok
+test_12_contact_honeypot_and_privacy (__main__.TestWorkbenchPortfolio.test_12_contact_honeypot_and_privacy)
+Contact page enforces honeypot protection, interactive email reveal/copy, and explicit privacy boundary. ... ok
+test_13_signature_interactions (__main__.TestWorkbenchPortfolio.test_13_signature_interactions)
+Profile rail, timelines, anime counter + 4 posters, scroll ball, filters, and track players exist without the removed asyk game. ... ok
+test_14_required_repository_files (__main__.TestWorkbenchPortfolio.test_14_required_repository_files)
+All required project files exist, are non-empty, and obsolete JS files are absent. ... ok
+test_15_real_audio_tracks_and_html5_player (__main__.TestWorkbenchPortfolio.test_15_real_audio_tracks_and_html5_player)
+Real MP3 tracks live at URL-safe paths, wire into HTML5 <audio preload='metadata'>, and remove Web Audio synth. ... ok
+test_16_poster_images_and_dream_block (__main__.TestWorkbenchPortfolio.test_16_poster_images_and_dream_block)
+All 4 poster JPGs exist, use lazy-loaded <img> with localized alt text, and the 30-year dream block exists in KK/RU/EN. ... ok
+test_17_circular_avatar_all_pages (__main__.TestWorkbenchPortfolio.test_17_circular_avatar_all_pages)
+Circular profile photo exists on all 5 pages (without rail-doodles) and removed asyk game stays clean. ... ok
+test_18_dream_concept_video (__main__.TestWorkbenchPortfolio.test_18_dream_concept_video)
+AI concept demo video exists at assets/video/dream-demo.mp4 and embeds cleanly with KK/RU/EN caption. ... ok
+test_19_barca_and_messi_media (__main__.TestWorkbenchPortfolio.test_19_barca_and_messi_media)
+FC Barcelona crest & Messi UCL photos exist, render cleanly with localized alt/captions, and have README attribution. ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.059s
+
+OK

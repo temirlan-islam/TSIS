@@ -1,0 +1,67 @@
+================================================================================
+TSIS #01 — PORTFOLIO DEMONSTRATION & AUDITED SUBMISSION METADATA
+================================================================================
+1. PROJECT & STUDENT METADATA
+- Student Name      : Islam Temirlan (Kazakh: Ислам Темірлан)
+- Student ID        : 24B031046  (included strictly in submission/ metadata only)
+- University/School : Kazakh-British Technical University (KBTU), SITE
+- Program & Cohort  : B.Sc. Information Systems, 3rd Year (Cohort 2024–2028)
+- Course / Task     : Software Engineering — TSIS #01
+- Live HTTPS URL    : https://tmrln.freedev.app
+- GitHub Repository : https://github.com/temirlan-islam/TSIS
+- Git Branch        : main
+- Audited Site SHA  : 2d5082bdc08ce4d9b31cbe750e8f27cea05cb0a3 (2d5082b)
+- Verification Date : December 06, 2026
+
+2. SUBMISSION PACKAGE & REPOSITORY EVIDENCE
+- submission/01_Report.pdf        : Full TSIS #01 Engineering Report (T1–T8 + Appendix A)
+- submission/03_AI_Evidence.pdf   : Selected AI workflow excerpts & Agentic Code Review
+- submission/04_Demo.txt          : Audited demo walkthrough & verification metadata
+- submission/src/run_verification.py  : Reproducible test, contrast & Playwright runner
+- submission/src/build_submission.py  : Reproducible PDF & demo metadata generator
+- submission/evidence/                : Genuine browser captures (HTTP, file://, mobile),
+                                        UML renders, File Manager screenshot, and JSON logs
+
+3. LIVE SITE & VERIFIED 5-PAGE ARCHITECTURE (ZERO FRAMEWORKS / ZERO FETCH())
+- index.html      : Sticky circular-portrait rail, Ashybulak/120 ENT/KBTU origin, Currently 2x2, Path
+- education.html  : Full 6-stage Karpathy timeline, School #125 & KBTU official links, 6 course cards
+- projects.html   : Lex Fridman grouped index (5 filter tabs, expandable arch notes, 3 GitHub repos)
+- beyond.html     : 4 lazy posters + 1,840+ counter, 30-Yr Dream + AI MP4 video, Barça/Messi, gym,
+                    EN/RU lyrics + 2 HTML5 MP3 players (assets/audio/tell-me.mp3, lokony-volos.mp3)
+- contact.html    : Click-to-reveal fromCharCode email + copy fallback, validated honeypot form, Privacy
+
+4. EXECUTED VERIFICATION SUMMARY (OBSERVED FROM RUNS)
+- Automated suite (python tests/test_site.py): 19 / 19 checks OK in 0.059s
+  (UTF-8, landmarks, 249-key KK/RU/EN parity, 9 Kazakh Cyrillic glyphs, zero PII/GPA,
+  zero robotics/clichés, ARIA/motion rules, honeypot/privacy, MP3/MP4/poster/avatar/Barça checks).
+- Live HTTP matrix (Playwright Chromium): 30 / 30 combinations (5 pages x kk/ru/en x 1280x800 &
+  360x780) -> 0 console/page errors, 0px horizontal overflow, all avatars & landmarks verified.
+- Offline direct file:// matrix: 15 / 15 combinations (all 5 pages x kk/ru/en at 1280x800) ->
+  0 errors, 0px overflow, inline SVG symbols loaded, ?lang= navigation persistence verified.
+- Interactive checks verified:
+  * Language switcher updates HTML lang/title and preserves ?lang=kk across navigation (HTTP & file://)
+  * Mobile drawer toggles via #menu-toggle and closes cleanly on Escape
+  * Project filters return 5 / 1 / 1 / 1 / 2 cards + expandable aria-expanded notes
+  * Media verified: 4 posters + Barça/Messi loaded; dream-demo.mp4 (1280x720, 10s);
+    tell-me.mp3 (168.4s) & lokony-volos.mp3 (218s) mutually auto-pause
+  * Contact flow: zero raw email on load, localized errors, #hp-website blocks bots, reveal + copy OK
+- Color contrast audit (css/tokens.css): 13 / 13 foreground/background pairs pass >= 4.5:1 normal-text
+  contrast (range 6.73:1 to 18.43:1; 12/13 pass 7.0:1).
+- Live HTTPS probe (https://tmrln.freedev.app/): HTTP 200 loaded main/rail DOM cleanly.
+- User-reported manual peer review: Uali Nurlybek (tested 3 languages across desktop & 360px mobile).
+
+5. GENUINE SCREENSHOT FILES IN submission/evidence/
+- index_en_1280x800_http.png        | education_en_1280x800_http.png    | projects_en_1280x800_http.png
+- beyond-posters_en_1280x800_http.png| beyond-media_en_1280x800_http.png | beyond-audio_en_1280x800_http.png
+- contact_en_1280x800_http.png (before email reveal) | index_kk_1280x800_file.png (direct file://)
+- index_kk_360x780_http.png         | education_en_360x780_http.png     | projects_ru_360x780_http.png
+- beyond_en_360x780_http.png        | contact_en_360x780_http.png       | deployment_infinityfree_filemanager.png
+- uml_use_case.png                  | uml_component.png
+
+6. DOCUMENTED LIMITATIONS & SECURITY BOUNDARY
+- Contact form validates client-side without a server SMTP mail backend (intentional static architecture).
+- Google Fonts (Bitter, Golos Text, JetBrains Mono) fall back to system fonts when offline over file://.
+- InfinityFree default index2.html placeholder still appears in htdocs/ screenshot and awaits cleanup.
+- Accessibility relies on automated contrast, semantic, ARIA, and keyboard checks (no full manual
+  screen-reader WCAG 2.1 AA audit performed). No secrets, raw email, phone, IIN, or GPA committed.
+================================================================================
