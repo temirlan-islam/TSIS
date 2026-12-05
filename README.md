@@ -57,6 +57,12 @@ A calm, zero-dependency, 5-page trilingual (**Kazakh · Russian · English**) pe
 │       └── component.puml
 ├── tests/
 │   └── test_site.py
+├── submission/
+│   ├── 01_Report.pdf
+│   ├── 03_AI_Evidence.pdf
+│   ├── 04_Demo.txt
+│   ├── evidence/
+│   └── src/
 ├── README.md
 ├── AGENTS.md
 └── LICENSE

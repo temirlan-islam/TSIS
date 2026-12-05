@@ -6,29 +6,29 @@ flowchart LR
 
   subgraph Workbench["Temirlan Islam — Developer Workbench & Zine"]
     UC1("Switch Language (KK / RU / EN) with ?lang= & localStorage")
-    UC3("Explore Timeline (Ashybulak -> 120 ENT -> KBTU) & Teaching Work")
-    UC4("Filter 5 Engineering Tracks & Expand Architecture Notes")
-    UC5("Explore Anime Posters, AI Demo Video, Barça/Messi, Lyrics & MP3 Tracks")
-    UC6("Reveal & Copy Obfuscated Email + GitHub / LinkedIn")
-    UC7("Validate & Submit Contact Form")
-    UC8("Navigate via Skip Link, ARIA States & Keyboard")
-    UC9("Trigger Honeypot Anti-Spam Rejection")
+    UC2("Explore Timeline (Ashybulak -> 120 ENT -> KBTU) & Teaching Work")
+    UC3("Filter 5 Engineering Tracks & Expand Architecture Notes")
+    UC4("Explore Anime Posters, AI Demo Video, Barça/Messi, Lyrics & MP3 Tracks")
+    UC5("Reveal & Copy Obfuscated Email + GitHub / LinkedIn")
+    UC6("Validate & Submit Contact Form")
+    UC7("Navigate via Skip Link, ARIA States & Keyboard")
+    UC8("Trigger Honeypot Anti-Spam Rejection (#hp-website)")
   end
 
   Visitor --> UC1
+  Visitor --> UC2
   Visitor --> UC3
   Visitor --> UC4
-  Visitor --> UC5
-  Visitor --> UC7
+  Visitor --> UC6
 
   Recruiter --> UC1
+  Recruiter --> UC2
   Recruiter --> UC3
-  Recruiter --> UC4
+  Recruiter --> UC5
   Recruiter --> UC6
-  Recruiter --> UC7
 
-  Assistive --> UC8
+  Assistive --> UC7
   Assistive --> UC1
 
-  Bot -.->|"blocked"| UC9
-  Bot -.->|"no raw email in HTML"| UC6
+  Bot -.->|"blocked"| UC8
+  Bot -.->|"no raw email in HTML"| UC5

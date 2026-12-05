@@ -12,11 +12,11 @@ rectangle "Temirlan Islam — Developer Workbench & Zine" {
   usecase "Switch Language\n(KK / RU / EN)" as UC_Lang
   usecase "Inspect Timeline (120 ENT),\n6 Courses & Teaching Work" as UC_Edu
   usecase "Filter 5 Engineering Tracks &\nExpand Architecture Notes" as UC_Proj
-  usecase "Explore Anime Posters, AI Video,\nBarça/Messi, Lyrics & MP3 Tracks" as UC_Beyond
+  usecase "Explore Anime Posters, AI Demo Video,\nBarça/Messi, Lyrics & MP3 Tracks" as UC_Beyond
   usecase "Reveal & Copy Obfuscated Email\n+ GitHub / LinkedIn" as UC_Email
   usecase "Validate & Submit\nContact Form" as UC_Form
   usecase "Navigate via Skip Link,\nARIA & Keyboard" as UC_A11y
-  usecase "Block Bot Submission\nvia Honeypot" as UC_Honeypot
+  usecase "Block Bot Submission\nvia Honeypot (#hp-website)" as UC_Honeypot
 }
 
 Visitor --> UC_Lang
