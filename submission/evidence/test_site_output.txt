@@ -38,6 +38,6 @@ test_19_barca_and_messi_media (__main__.TestWorkbenchPortfolio.test_19_barca_and
 FC Barcelona crest & Messi UCL photos exist, render cleanly with localized alt/captions, and have README attribution. ... ok
 
 ----------------------------------------------------------------------
-Ran 19 tests in 0.059s
+Ran 19 tests in 0.058s
 
 OK

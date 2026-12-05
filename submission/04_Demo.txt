@@ -10,7 +10,7 @@ TSIS #01 — PORTFOLIO DEMONSTRATION & AUDITED SUBMISSION METADATA
 - Live HTTPS URL    : https://tmrln.freedev.app
 - GitHub Repository : https://github.com/temirlan-islam/TSIS
 - Git Branch        : main
-- Audited Site SHA  : 2d5082bdc08ce4d9b31cbe750e8f27cea05cb0a3 (2d5082b)
+- Audited Site SHA  : fe4976bf3c3551f05e26459f8fb12a5b9e6c2aab (fe4976b)
 - Verification Date : December 06, 2026
 
 2. SUBMISSION PACKAGE & REPOSITORY EVIDENCE
@@ -31,7 +31,7 @@ TSIS #01 — PORTFOLIO DEMONSTRATION & AUDITED SUBMISSION METADATA
 - contact.html    : Click-to-reveal fromCharCode email + copy fallback, validated honeypot form, Privacy
 
 4. EXECUTED VERIFICATION SUMMARY (OBSERVED FROM RUNS)
-- Automated suite (python tests/test_site.py): 19 / 19 checks OK in 0.059s
+- Automated suite (python tests/test_site.py): 19 / 19 checks OK in 0.058s
   (UTF-8, landmarks, 249-key KK/RU/EN parity, 9 Kazakh Cyrillic glyphs, zero PII/GPA,
   zero robotics/clichés, ARIA/motion rules, honeypot/privacy, MP3/MP4/poster/avatar/Barça checks).
 - Live HTTP matrix (Playwright Chromium): 30 / 30 combinations (5 pages x kk/ru/en x 1280x800 &

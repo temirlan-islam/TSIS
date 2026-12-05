@@ -183,25 +183,25 @@ USE_CASE_HTML = """<!DOCTYPE html>
       <text x="510" y="76">UC1: Switch Language (KK / RU / EN) with ?lang= &amp; localStorage</text>
 
       <rect x="305" y="102" width="410" height="36" rx="18" fill="#F8F6F0" stroke="#141413" stroke-width="1.4"/>
-      <text x="510" y="124">UC3: Explore Timeline (Ashybulak -&gt; 120 ENT -&gt; KBTU) &amp; Teaching Work</text>
+      <text x="510" y="124">UC2: Explore Timeline (Ashybulak -&gt; 120 ENT -&gt; KBTU) &amp; Teaching Work</text>
 
       <rect x="305" y="150" width="410" height="36" rx="18" fill="#F8F6F0" stroke="#141413" stroke-width="1.4"/>
-      <text x="510" y="172">UC4: Filter 5 Engineering Tracks &amp; Expand Architecture Notes</text>
+      <text x="510" y="172">UC3: Filter 5 Engineering Tracks &amp; Expand Architecture Notes</text>
 
       <rect x="305" y="198" width="410" height="36" rx="18" fill="#F8F6F0" stroke="#141413" stroke-width="1.4"/>
-      <text x="510" y="220">UC5: Explore Anime Posters, AI Demo Video, Barça/Messi, Lyrics &amp; MP3 Tracks</text>
+      <text x="510" y="220">UC4: Explore Anime Posters, AI Demo Video, Barça/Messi, Lyrics &amp; MP3 Tracks</text>
 
       <rect x="305" y="246" width="410" height="36" rx="18" fill="#F8F6F0" stroke="#004D98" stroke-width="1.5"/>
-      <text x="510" y="268">UC6: Reveal &amp; Copy Obfuscated Email + GitHub / LinkedIn</text>
+      <text x="510" y="268">UC5: Reveal &amp; Copy Obfuscated Email + GitHub / LinkedIn</text>
 
       <rect x="305" y="294" width="410" height="36" rx="18" fill="#F8F6F0" stroke="#141413" stroke-width="1.4"/>
-      <text x="510" y="316">UC7: Validate &amp; Submit Contact Form</text>
+      <text x="510" y="316">UC6: Validate &amp; Submit Contact Form</text>
 
       <rect x="305" y="342" width="410" height="36" rx="18" fill="#F8F6F0" stroke="#004D98" stroke-width="1.5"/>
-      <text x="510" y="364">UC8: Navigate via Skip Link, ARIA States &amp; Keyboard</text>
+      <text x="510" y="364">UC7: Navigate via Skip Link, ARIA States &amp; Keyboard</text>
 
       <rect x="305" y="390" width="410" height="36" rx="18" fill="#F9EAF0" stroke="#A50044" stroke-width="1.5"/>
-      <text x="510" y="412" fill="#A50044">UC9: Trigger Honeypot Anti-Spam Rejection (#hp-website)</text>
+      <text x="510" y="412" fill="#A50044">UC8: Trigger Honeypot Anti-Spam Rejection (#hp-website)</text>
     </g>
 
     <path d="M225 72 L303 72" stroke="#004D98" stroke-width="1.5" marker-end="url(#arr-blue)" fill="none"/>

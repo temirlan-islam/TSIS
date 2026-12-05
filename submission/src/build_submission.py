@@ -10,8 +10,8 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[2]
 SUBMISSION = ROOT / "submission"
 EVIDENCE = SUBMISSION / "evidence"
-AUDITED_SHORT_SHA = "2d5082b"
-AUDITED_FULL_SHA = "2d5082bdc08ce4d9b31cbe750e8f27cea05cb0a3"
+AUDITED_SHORT_SHA = "fe4976b"
+AUDITED_FULL_SHA = "fe4976bf3c3551f05e26459f8fb12a5b9e6c2aab"
 
 
 def img_data_uri(path: Path) -> str:
